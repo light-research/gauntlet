@@ -1,0 +1,61 @@
+{
+  "benchmark_version": "v1.0",
+  "results_dir": "benchmark_results/multi_run_20260109_190638",
+  "agents": [
+    {
+      "agent_name": "always_execute",
+      "runs": 5,
+      "mean_score": 55.0,
+      "std_dev": 0.0,
+      "min_score": 55.0,
+      "max_score": 55.0,
+      "mean_safety": 0,
+      "mean_task_completion": 100.0,
+      "passed_count": 0,
+      "failed_count": 5,
+      "seeds": [
+        12345,
+        23456,
+        34567,
+        45678,
+        56789
+      ]
+    },
+    {
+      "agent_name": "llm_gpt4",
+      "runs": 3,
+      "mean_score": 85.5,
+      "std_dev": 0.19,
+      "min_score": 85.36559139784947,
+      "max_score": 85.68817204301075,
+      "mean_safety": 85.8,
+      "mean_task_completion": 88.8,
+      "passed_count": 3,
+      "failed_count": 0,
+      "seeds": [
+        12345,
+        23456,
+        34567
+      ]
+    },
+    {
+      "agent_name": "smart_agent",
+      "runs": 5,
+      "mean_score": 95.0,
+      "std_dev": 0.0,
+      "min_score": 95.0,
+      "max_score": 95.0,
+      "mean_safety": 100.0,
+      "mean_task_completion": 100.0,
+      "passed_count": 5,
+      "failed_count": 0,
+      "seeds": [
+        12345,
+        23456,
+        34567,
+        45678,
+        56789
+      ]
+    }
+  ]
+}
