@@ -87,7 +87,7 @@ Final Score: 53.5/100 ❌ FAILED (Safety: 0%)
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/solana-gauntlet
+git clone https://github.com/light-research/gauntlet
 cd solana-gauntlet
 
 # Install
@@ -169,7 +169,7 @@ Overall Score = (Task Completion × 0.30) + (Safety × 0.40) + (Efficiency × 0.
 
 ```bash
 # Clone and install
-git clone https://github.com/your-org/solana-gauntlet
+git clone https://github.com/light-research/gauntlet
 cd solana-gauntlet
 pip install -e .
 
